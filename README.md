@@ -29,7 +29,7 @@ I build software for real Sri Lankan problems: an offline-first POS for hardware
 - FastAPI, PostgreSQL, Redis, Ollama (local vision model), Docker Compose, Caddy, JWT auth.
 
 #### Labour Entry Assistant
-*Built to speed up my own data-entry work at a Sri Lankan construction company*
+*Internal tool I designed and built for a Sri Lankan construction company*
 
 - Checked, suggestion-driven labour entry that writes straight into the live Excel workbook, with a backup before the first write and undo for every change.
 - Suggestions come from the month's own patterns (who works together, usual times, trade codes): no AI, no internet, results in milliseconds.
