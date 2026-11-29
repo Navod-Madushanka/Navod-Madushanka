@@ -1,4 +1,4 @@
-### Hi, I'm Navod Madushanka 👋
+### Hi, I'm Navod Maithripala 👋
 
 Full-stack software engineer in Sri Lanka · BEng (Hons) Software Engineering, GPA 3.8
 
@@ -52,4 +52,5 @@ I build software for real Sri Lankan problems: an offline-first POS for hardware
 
 ### Contact
 
-📫 maithripalanavod@gmail.com
+- 📫 maithripalanavod@gmail.com
+- 💼 [LinkedIn]() <!-- paste your LinkedIn URL inside the () -->
