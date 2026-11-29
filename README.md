@@ -1,49 +1,55 @@
-### Hi there, I'm Navod Madushanka 👋
+### Hi, I'm Navod Madushanka 👋
 
-I am a Software Engineer with a BEng (Hons) in Software Engineering (GPA: 3.8). I specialize in building full-stack applications, multi-tenant SaaS platforms, and robust backend architectures using **Java (Spring Boot)**, **FastAPI (Python)**, and **React/TypeScript**.
+Full-stack software engineer in Sri Lanka · BEng (Hons) Software Engineering, GPA 3.8
 
-* 🔭 **Current Focus:** Building an offline-hybrid POS system for Sri Lankan hardware shops featuring local slang recognition, product kits, and store-mapping.
-* 🏥 **Recent Experience:** Software Engineering Intern at the University of Peradeniya, developing a Kidney Transplant Compatibility & Risk Assessment System.
-* 💡 **Note on Profile Repositories:** Most of my production-grade, commercial, and enterprise code is securely hosted in **private repositories**. Below and in my showcase repo, you will find highlights of my production architectures and core projects.
+I build software for real Sri Lankan problems: an offline-first POS for hardware shops, a kidney transplant compatibility system, and a tool that speeds up construction-site labour entry.
 
----
-
-### 🛠️ Core Tech Stack
-* **Languages & Backend:** Java (SE/EE), Spring Boot, Python, FastAPI, PHP, JavaScript, TypeScript.
-* **Frontend & Mobile:** React 18, React Native, Android Development, Tailwind CSS, HTML/CSS.
-* **Databases & Caching:** PostgreSQL, MySQL, Redis, Firebase.
-* **DevOps & Tools:** Docker & Docker Compose, Git/GitHub, Caddy.
+- **Main stack:** C# / ASP.NET Core · Python / FastAPI · TypeScript / React · Dart / Flutter · PostgreSQL · SQLite · Redis · Docker · GitHub Actions · Cloudflare
+- **Also worked with:** Java / Spring Boot · React Native · Android · Firebase · MySQL · PHP
 
 ---
 
-### 📫 Connect with Me
-* **Email:** maithripalanavod@gmail.com
-* **Phone:** +94 72 529 3771
-* **Location:** Mattegoda, Sri Lanka
+### Featured projects
 
-* # 🚀 Featured Engineering Projects
+#### Kadē: offline-first POS for Sri Lankan hardware shops
+*Private repo, since it's a product in development. Happy to walk through the code in an interview.*
 
-A curated overview of my production-level software systems, cloud architectures, and enterprise projects.
+- The till keeps billing with no internet, no cloud and no valid login. Stock, cash and customer credit are folds over an append-only movement ledger, so terminals sync operations, never totals that could overwrite each other.
+- Multi-tenant PostgreSQL 17 with row-level security, and a protobuf sync contract generated for both C# and Dart.
+- Flutter Windows till, React PWA admin panel, ASP.NET Core (.NET 10) API, SQLite + SQLCipher on the till.
+- Sinhala and English product search with shop-edited aliases; Sinhala receipts printed on thermal printers.
+- 1,300+ automated tests, plus a deterministic simulation harness that injects network partitions, duplicated and reordered messages, and crashes.
+
+#### Kidney Transplant Compatibility & Risk Assessment System
+*Software Engineering Intern, Faculty of Engineering, University of Peradeniya (2026)*
+
+- A 7-step clinical pipeline: ABO blood group, HLA mismatch, donor-specific antibodies (MFI), crossmatch, cPRA and LKDPI risk grading.
+- On-premise AI extraction of HLA typing and 100+ row antibody charts from photos, with every value verified by a doctor.
+- Paired kidney exchange module: two-way and three-way swaps and altruistic chains, solved with integer programming.
+- FastAPI, PostgreSQL, Redis, Ollama (local vision model), Docker Compose, Caddy, JWT auth.
+
+#### Labour Entry Assistant
+*Built to speed up my own data-entry work at a Sri Lankan construction company*
+
+- Checked, suggestion-driven labour entry that writes straight into the live Excel workbook, with a backup before the first write and undo for every change.
+- Suggestions come from the month's own patterns (who works together, usual times, trade codes): no AI, no internet, results in milliseconds.
+- A command language and SQL over the workbook for bulk changes, queued for review before anything is written.
+- FastAPI + Excel COM (xlwings), React + TypeScript, SQLite audit log. Ships as a one-click Windows .exe built in GitHub Actions. 312 backend tests and 62 end-to-end scripts.
+
+#### airouter: a zero-cost AI assistant
+
+- Sends each question to the best free model (Groq, Gemini or a local Ollama model) and keeps every model under 90% of its quota.
+- Rules first, a local classifier for unclear messages, and fallback chains when a model runs out of quota. Routing accuracy 36/40 on a golden test set; 208 tests.
+
+### More projects
+
+- [**Saddlebag**](https://github.com/Navod-Madushanka/Mod_Manager_RDR2): an RDR2 mod manager (C#, WPF) that checks the game folder against a clean snapshot before you go Online.
+- [**Horse Personalities**](https://github.com/Navod-Madushanka/Horse_Personality_mod_RDR2): an RDR2 mod (C#) that gives every horse you own a hidden, breed-based personality.
+- **WhatsApp CRM**: a multi-tenant CRM on Meta's Cloud API. React 18 + TypeScript frontend, with a [FastAPI + Celery backend](https://github.com/Navod-Madushanka/Meta-Integrated_WhatsApp_CRM_Backend).
+- [**Forza Horizon 6 tuning calculator**](https://github.com/Navod-Madushanka/Forza_Horizon_Tuning_Calculator): a single-page tuning setup sheet in plain HTML and JavaScript.
 
 ---
 
-### 1. Cloud-Offline Hybrid POS System for Hardware Shops (Sri Lanka)
-* **Type:** Production-level SaaS / Hybrid Desktop-Cloud System
-* **Tech Stack:** Java, Spring Boot, React, PostgreSQL, Local SQLite/Redis sync layer.
-* **Key Features:**
-  * **Offline-First Architecture:** Designed for local hardware shops with intermittent internet connections, ensuring uninterrupted POS operations and background syncing.
-  * **Sri Lankan Slang Recognition:** NLP-assisted item lookup matching local colloquial terms (e.g., local names for nails, pipes, and fittings) to inventory items.
-  * **Hardware Mapping:** Store layout coordinate mapping helping shop owners and staff instantly locate items without manually searching the entire store.
-  * **Product Kits:** Bundle management for construction packages (e.g., plumbing kits containing pipes, elbows, and solvent cement).
+### Contact
 
-### 2. Kidney Transplant Compatibility & Risk Assessment System
-* **Context:** Developed during my Software Engineering Internship at the Faculty of Engineering, University of Peradeniya.
-* **Tech Stack:** FastAPI (Python), PostgreSQL, Redis, Docker Compose, Caddy, Ollama (on-premise vision model), PyJWT.
-* **Key Features:**
-  * Built a 7-step clinical pipeline handling ABO blood group, HLA mismatch, donor-specific antibodies (MFI), crossmatch, cPRA, and LKDPI risk grading.
-  * Engineered an on-premise AI document extraction pipeline using a local vision model to parse HLA typing and 100+ row antibody charts from photos with mandatory doctor verification.
-  * Designed a paired kidney exchange module resolving two-way/three-way swaps and altruistic chains via integer programming.
-
-### 3. Meta-Integrated WhatsApp CRM (SaaS)
-* **Tech Stack:** React 18, TypeScript, Tailwind CSS, FastAPI (Python), PostgreSQL, React Query.
-* **Key Features:** Multi-tenant SaaS platform enabling businesses to integrate Meta’s official Cloud API for automated onboarding, template approvals, and high-volume bulk messaging.
+📫 maithripalanavod@gmail.com
